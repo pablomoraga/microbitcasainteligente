@@ -18,4 +18,4 @@ Recurso Educativo Abierto (REA) de **Computación y Robótica** para **5º de Ed
 - Créditos
 
 ## Licencia
-© Juan Pablo Moraga Romero. Obra publicada con licencia [Creative Commons Reconocimiento-NoComercial-CompartirIgual 4.0 (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es).
+© Juan Pablo Moraga Romero. Obra publicada con licencia [Creative Commons Reconocimiento-NoComercial-SinObraDerivada 4.0 (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es).
